@@ -1,16 +1,17 @@
 {
- "sa-mesa-longa|2026-12-29": 4.5,
  "sa-mesa-longa|2027-01-01": 4.5,
- "capo-mannu|2026-12-29": 4.0,
  "capo-mannu|2027-01-01": 4.5,
- "mini-capo|2026-12-29": 3.5,
  "mini-capo|2027-01-01": 4.0,
  "sa-mesa-longa|2027-01-02": 4.0,
  "capo-mannu|2027-01-02": 3.5,
  "mini-capo|2027-01-02": 3.0,
  "sa-mesa-longa|2027-01-03": 3.0,
  "capo-mannu|2027-01-03": 3.0,
- "capo-mannu|2027-01-04": 4.0,
- "mini-capo|2027-01-04": 4.0,
- "mini-capo|2027-01-03": 3.0
+ "capo-mannu|2027-01-04": 5,
+ "mini-capo|2027-01-04": 5,
+ "mini-capo|2027-01-03": 3.0,
+ "sa-mesa-longa|2027-01-04": 5,
+ "sa-mesa-longa|2027-01-05": 5,
+ "capo-mannu|2027-01-05": 5,
+ "mini-capo|2027-01-05": 5
 }
